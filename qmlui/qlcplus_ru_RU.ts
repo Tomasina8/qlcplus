@@ -1868,14 +1868,14 @@ Remove or move the conflicting fixture first.</source>
     <message>
         <location filename="qml/fixturesfunctions/FixtureRemap.qml" line="496"/>
         <source>Target — drop new fixtures here</source>
-        <translation>Целевые — перетащите сюда новые приборы</translation>
+        <translation>Целевые — перетащите сюда приборы</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/FixtureRemap.qml" line="548"/>
         <source>Drag fixtures from the browser
 into this area</source>
-        <translation>Перетащите приборы из левой колонки 
-в эту область</translation>
+        <translation>Перетащите в эту область
+приборы из левой колонки</translation>
     </message>
 </context>
 <context>
@@ -2857,7 +2857,7 @@ It can be adjusted in the UI Settings panel, from the Actions menu.</source>
     <message>
         <location filename="qml/PaletteFanningBox.qml" line="255"/>
         <source>Z Centered</source>
-        <translation></translation>
+        <translation>Центрирование Z</translation>
     </message>
     <message>
         <location filename="qml/PaletteFanningBox.qml" line="280"/>
@@ -3511,7 +3511,7 @@ It can be adjusted in the UI Settings panel, from the Actions menu.</source>
     <message>
         <location filename="qml/popup/PopupDMXDump.qml" line="109"/>
         <source>Target Scene</source>
-        <translation>Целевая сцена</translation>
+        <translation>Куда сохранить</translation>
     </message>
     <message>
         <location filename="qml/popup/PopupDMXDump.qml" line="133"/>
@@ -4822,7 +4822,7 @@ Please provide a different name.</source>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="168"/>
         <source>Grid units</source>
-        <translation>Единица измерения сетки</translation>
+        <translation>Ед. измер. сетки</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="174"/>
@@ -4842,27 +4842,27 @@ Please provide a different name.</source>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="224"/>
         <source>Top view</source>
-        <translation>Вид сверху</translation>
+        <translation>Сверху</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="225"/>
         <source>Front view</source>
-        <translation>Вид спереди</translation>
+        <translation>Спереди</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="226"/>
         <source>Right side view</source>
-        <translation>Вид справа</translation>
+        <translation>Справа</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="227"/>
         <source>Left side view</source>
-        <translation>Вид слева</translation>
+        <translation>Слева</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="238"/>
         <source>Show fixture groups</source>
-        <translation>Показать группы приборов</translation>
+        <translation>Группы приборов</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="252"/>
@@ -5010,7 +5010,7 @@ Please provide a different name.</source>
     <message>
         <location filename="qml/fixturesfunctions/3DView/SettingsView3D.qml" line="350"/>
         <source>Show fixture groups</source>
-        <translation>Показать группы приборов</translation>
+        <translation>Группы приборов</translation>
     </message>
     <message>
         <location filename="qml/fixturesfunctions/3DView/SettingsView3D.qml" line="366"/>
@@ -7417,12 +7417,12 @@ There is either not enough space or the target universe is invalid</source>
     <message>
         <location filename="qml/virtualconsole/VCPageProperties.qml" line="136"/>
         <source>Add page to the left</source>
-        <translation>Добавить страницу слева</translation>
+        <translation>&lt;&lt; Добавить страницу</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCPageProperties.qml" line="145"/>
         <source>Add page to the right</source>
-        <translation>Добавить страницу справа</translation>
+        <translation>Добавить страницу &gt;&gt;</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCPageProperties.qml" line="159"/>
@@ -7641,7 +7641,7 @@ There is either not enough space or the target universe is invalid</source>
     <message>
         <location filename="qml/virtualconsole/VCSliderProperties.qml" line="367"/>
         <source>Monitor channel levels</source>
-        <translation>Показывать фактический уровень</translation>
+        <translation>Показ. фактический уровень</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCSliderProperties.qml" line="375"/>
@@ -7666,7 +7666,7 @@ There is either not enough space or the target universe is invalid</source>
     <message>
         <location filename="qml/virtualconsole/VCSliderProperties.qml" line="441"/>
         <source>Catch up with the external controller input value</source>
-        <translation>Перехватить значение с внешнего контроллера</translation>
+        <translation>Перехватить значение с контроллера</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCSliderProperties.qml" line="449"/>
@@ -8084,7 +8084,7 @@ the widget to populate this list</source>
     <message>
         <location filename="qml/virtualconsole/VCWidgetProperties.qml" line="376"/>
         <source>Background image</source>
-        <translation>Подложка фона</translation>
+        <translation>Подложка</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCWidgetProperties.qml" line="401"/>
@@ -8099,7 +8099,7 @@ the widget to populate this list</source>
     <message>
         <location filename="qml/virtualconsole/VCWidgetProperties.qml" line="427"/>
         <source>Z-Index</source>
-        <translation>Порядок (Z-index)</translation>
+        <translation>Порядок</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCWidgetProperties.qml" line="447"/>
@@ -8302,7 +8302,7 @@ the widget to populate this list</source>
     <message>
         <location filename="qml/virtualconsole/VCXYPadProperties.qml" line="102"/>
         <source>Reverse</source>
-        <translation>Обратный</translation>
+        <translation>Инверт.</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/VCXYPadProperties.qml" line="105"/>
