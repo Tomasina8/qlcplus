@@ -22,6 +22,7 @@
 
 #include <QStringList>
 #include <QQuickItem>
+#include <QMutex>
 #include <QVariant>
 
 #include "previewcontext.h"
@@ -85,6 +86,9 @@ public:
     Q_INVOKABLE void addUniverse();
     Q_INVOKABLE void removeLastUniverse();
     Q_INVOKABLE int  universesCount();
+
+    /** Set the passthrough mode of the universe with the given ID */
+    Q_INVOKABLE void setPassthroughMode(quint32 universeId, int mode);
 
     /** Get/Set the global output blackout state */
     bool blackout() const;
@@ -172,17 +176,28 @@ public:
     Q_INVOKABLE void setInputProfile(int universe, QString profileName);
 
     Q_INVOKABLE void configurePlugin(bool input);
+    Q_INVOKABLE void rescanDevices();
 
     bool inputCanConfigure() const;
     bool outputCanConfigure() const;
+
+    /** Return the input values received on the selected universe */
+    Q_INVOKABLE QVariantList inputMonitorValues();
 
 signals:
     void inputCanConfigureChanged();
     void outputCanConfigureChanged();
 
+protected slots:
+    void slotInputMonitorValueChanged(quint32 universe, quint32 channel, uchar value, const QString& key);
+
 private:
     void clearInputList();
     void clearOutputList();
+
+    /** The last input values received, per universe */
+    QHash<quint32, QByteArray> m_inputMonitorValues;
+    QMutex m_inputMonitorMutex;
 
     /*********************************************************************
      * Input Profiles
