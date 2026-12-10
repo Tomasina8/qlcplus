@@ -289,7 +289,7 @@ Changes will be lost if you don&apos;t save them.</source>
     <message>
         <location filename="qml/fixtureeditor/AliasEditor.qml" line="154"/>
         <source>With</source>
-        <translation>С</translation>
+        <translation>На</translation>
     </message>
     <message>
         <location filename="qml/fixtureeditor/AliasEditor.qml" line="245"/>
@@ -1231,7 +1231,7 @@ Changes will be lost if you don&apos;t save them.</source>
     <message>
         <location filename="qml/fixtureeditor/EditorView.qml" line="175"/>
         <source>General</source>
-        <translation>Основные</translation>
+        <translation>Общие сведения</translation>
     </message>
     <message>
         <location filename="qml/fixtureeditor/EditorView.qml" line="184"/>
@@ -2923,7 +2923,7 @@ It can be adjusted in the UI Settings panel, from the Actions menu.</source>
     <message>
         <location filename="qml/fixtureeditor/PhysicalProperties.qml" line="37"/>
         <source>Bulb</source>
-        <translation>Излучатель</translation>
+        <translation>Источник света</translation>
     </message>
     <message>
         <location filename="qml/fixtureeditor/PhysicalProperties.qml" line="48"/>
@@ -2945,7 +2945,7 @@ It can be adjusted in the UI Settings panel, from the Actions menu.</source>
     <message>
         <location filename="qml/fixtureeditor/PhysicalProperties.qml" line="104"/>
         <source>Lens</source>
-        <translation>Объектив</translation>
+        <translation>Линза</translation>
     </message>
     <message>
         <location filename="qml/fixtureeditor/PhysicalProperties.qml" line="137"/>
@@ -8663,7 +8663,7 @@ the widget to populate this list</source>
     <message>
         <location filename="qml/virtualconsole/WidgetsList.qml" line="45"/>
         <source>Label</source>
-        <translation>Текст</translation>
+        <translation>Надпись</translation>
     </message>
     <message>
         <location filename="qml/virtualconsole/WidgetsList.qml" line="46"/>
